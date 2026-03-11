@@ -1,0 +1,52 @@
+Timestamp,Tier,Pattern,Guesses Taken,Success
+2026-03-10 15:01:56,6-8,All Red,1,True
+2026-03-10 15:02:28,K-2,All Red,3,True
+2026-03-10 15:02:37,K-2,All Black,3,False
+2026-03-10 15:03:03,K-2,All Red,3,True
+2026-03-10 15:03:36,K-2,All Red,3,False
+2026-03-10 15:04:24,K-2,All Black,3,False
+2026-03-10 15:09:18,K-2,All Face Cards,3,True
+2026-03-10 15:13:33,K-2,Even Numbers,1,True
+2026-03-10 15:18:10,K-2,Even Numbers,3,True
+2026-03-10 15:18:40,K-2,All Red,3,True
+2026-03-10 15:19:19,3-5,All Red,1,True
+2026-03-10 15:19:40,3-5,Prime Numbers,2,True
+2026-03-10 15:20:03,3-5,All Hearts,3,False
+2026-03-10 15:20:25,3-5,All Queens,1,True
+2026-03-10 15:20:42,3-5,Even Numbers,1,True
+2026-03-10 15:21:00,3-5,All Hearts,2,True
+2026-03-10 15:21:19,6-8,Prime Numbers,1,True
+2026-03-10 15:21:37,6-8,Sum > 20 (Group),1,True
+2026-03-10 15:21:48,6-8,All Red,3,True
+2026-03-10 15:22:25,6-8,Prime Numbers,3,True
+2026-03-10 15:26:15,6-8,All Face Cards,2,True
+2026-03-10 15:26:34,3-5,Prime Numbers,1,True
+2026-03-10 15:26:47,6-8,Even Numbers,1,True
+2026-03-10 15:29:10,K-2,All Red,2,True
+2026-03-10 15:29:21,K-2,All Black,1,True
+2026-03-10 15:29:26,3-5,All Face Cards,3,False
+2026-03-10 15:29:35,6-8,All Queens,1,True
+2026-03-10 15:40:04,K-2,All Queens,1,True
+2026-03-10 15:40:14,3-5,All Queens,1,True
+2026-03-10 15:40:25,3-5,All Red,1,True
+2026-03-10 15:40:36,6-8,All Red,1,True
+2026-03-10 15:41:16,6-8,All Queens,3,True
+2026-03-10 15:52:25,K-2,All Red,1,True
+2026-03-10 15:56:22,K-2,Even Numbers,2,True
+2026-03-10 16:02:17,K-2,Even Numbers,3,True
+2026-03-10 16:02:51,3-5,Prime Numbers,2,True
+2026-03-10 16:05:14,K-2,All Red,1,True
+2026-03-10 16:05:27,3-5,Prime Numbers,3,False
+2026-03-10 16:05:37,3-5,Prime Numbers,1,True
+2026-03-10 16:05:46,6-8,Sum > 20 (Group),3,False
+2026-03-10 16:06:02,6-8,All Face Cards,2,True
+2026-03-10 16:06:26,K-2,All Red,1,True
+2026-03-10 16:06:35,6-8,All Red,1,True
+2026-03-10 16:06:46,3-5,All Face Cards,3,True
+2026-03-10 16:06:54,6-8,All Face Cards,3,True
+2026-03-10 16:11:20,6-8,All Face Cards,1,True
+2026-03-10 16:11:51,PvP (Extra Credit),All Black,1,True
+2026-03-10 16:12:04,6-8,All Hearts,2,True
+2026-03-10 16:12:16,3-5,All Queens,1,True
+2026-03-10 16:12:28,K-2,All Black,1,True
+2026-03-11 03:28:40,PvP (Extra Credit),All Hearts,1,True
